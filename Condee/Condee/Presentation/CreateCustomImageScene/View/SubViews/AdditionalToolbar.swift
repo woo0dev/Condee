@@ -17,33 +17,32 @@ struct AdditionalToolbar: View {
 				viewModel.didSelectAddPhotoButton()
 			}, label: {
 				Image(systemName: "photo.on.rectangle.angled")
-					.resizable()
-					.scaledToFit()
-					.frame(width: 30, height: 30)
+					.font(.system(size: 20))
 			})
 			.accessibilityIdentifier("AddPhotoButton")
-			.buttonStyle(.plain)
+			.buttonStyle(.capsule)
 			Button(action: {
 				viewModel.didSelectAddStickerButton()
 			}, label: {
 				Image(systemName: "face.smiling")
-					.resizable()
-					.scaledToFit()
-					.frame(width: 30, height: 30)
+					.font(.system(size: 20))
 			})
 			.accessibilityIdentifier("AddStickerButton")
-			.buttonStyle(.plain)
+			.buttonStyle(.capsule)
 			Button(action: {
 				viewModel.actionSheetType = .text
 				viewModel.didSelectAddTextButton()
 			}, label: {
 				Image(systemName: "square.and.pencil")
-					.resizable()
-					.scaledToFit()
-					.frame(width: 30, height: 30)
+					.font(.system(size: 20))
 			})
 			.accessibilityIdentifier("AddTextButton")
-			.buttonStyle(.plain)
+			.buttonStyle(.capsule)
 		}
+		.padding(4)
+		.background(
+			Capsule()
+				.fill(Color.blue.opacity(0.4))
+		)
 	}
 }

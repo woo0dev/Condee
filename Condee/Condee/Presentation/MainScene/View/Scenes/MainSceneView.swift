@@ -33,7 +33,7 @@ struct MainSceneView: View {
 							Label("새로 만들기", systemImage: "plus")
 						})
 						.accessibilityIdentifier("AddButton")
-						.buttonStyle(RoundedRectangleButtonStyle())
+						.buttonStyle(.roundedRectangle)
 						.padding(20)
 					}
 				}

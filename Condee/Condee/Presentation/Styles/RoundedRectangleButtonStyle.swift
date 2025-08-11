@@ -18,3 +18,7 @@ struct RoundedRectangleButtonStyle: ButtonStyle {
 			.scaleEffect(configuration.isPressed ? 0.95 : 1.0)
 	}
 }
+
+extension ButtonStyle where Self == RoundedRectangleButtonStyle {
+	static var roundedRectangle: RoundedRectangleButtonStyle { RoundedRectangleButtonStyle() }
+}

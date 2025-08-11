@@ -39,7 +39,7 @@ struct CreateCustomImageSceneView: View {
 							AdditionalToolbar(viewModel: viewModel)
 							Button(action: viewModel.toggleGridPatternColor, label: {
 								GridPatternBackgroundView(color: $viewModel.gridPatternColor)
-									.frame(width: 30, height: 30)
+									.frame(width: 40, height: 40)
 									.cornerRadius(20)
 									.overlay(Circle().stroke(Color.gray, lineWidth: 2))
 							})
@@ -48,12 +48,6 @@ struct CreateCustomImageSceneView: View {
 						.frame(height: toolbarHeight)
 						.padding([.leading, .trailing], 20)
 					}
-					.overlay(
-						Rectangle()
-							.frame(height: 1)
-							.foregroundColor(.gray),
-						alignment: .top
-					)
 				}
 			}
 		}

@@ -69,7 +69,7 @@ struct TextExtractorView: View {
 						}, label: {
 							Text("편집")
 						})
-						.buttonStyle(RoundedRectangleButtonStyle())
+						.buttonStyle(.roundedRectangle)
 						.padding(.bottom)
 					} else {
 						ImageCropView(cropRect: $viewModel.cropRect, imageRect: $viewModel.imageRect, image: image)
@@ -84,7 +84,7 @@ struct TextExtractorView: View {
 							Text("배경 제거하기")
 						})
 						.accessibilityIdentifier("ExtractButton")
-						.buttonStyle(RoundedRectangleButtonStyle())
+						.buttonStyle(.roundedRectangle)
 						.padding(.bottom)
 					}
 				} else if let selectedExtractedImage = viewModel.selectedExtractedImage {

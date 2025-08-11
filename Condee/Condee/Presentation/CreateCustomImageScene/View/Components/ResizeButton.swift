@@ -14,37 +14,32 @@ struct ResizeButton: View {
 	let maxSize: CGFloat
 	
 	var body: some View {
-		HStack(spacing: 0) {
+		HStack(spacing: 4) {
 			Button(action: {
 				if size - 1 >= minSize {
 					size -= 1
 				}
 			}, label: {
 				Image(systemName: "minus")
-					.font(.system(size: 17))
-					.frame(maxWidth: .infinity, maxHeight: .infinity)
+					.font(.system(size: 20))
 			})
 			.accessibilityIdentifier("IncreaseFontSizeButton")
-			.frame(width: 30, height: 30)
-			.foregroundStyle(.primary)
-			Divider()
-				.frame(width: 1, height: 30)
-				.foregroundStyle(.primary)
+			.buttonStyle(.capsule)
 			Button(action: {
 				if size + 1 <= maxSize {
 					size += 1
 				}
 			}, label: {
 				Image(systemName: "plus")
-					.font(.system(size: 17))
-					.frame(maxWidth: .infinity, maxHeight: .infinity)
+					.font(.system(size: 20))
 			})
 			.accessibilityIdentifier("DecreaseFontSizeButton")
-			.frame(width: 30, height: 30)
-			.foregroundStyle(.primary)
+			.buttonStyle(.capsule)
 		}
-		.frame(height: 30)
-		.background(Color.gray)
-		.clipShape(RoundedRectangle(cornerRadius: 10))
+		.padding(4)
+		.background(
+			Capsule()
+				.fill(Color.blue.opacity(0.4))
+		)
 	}
 }
